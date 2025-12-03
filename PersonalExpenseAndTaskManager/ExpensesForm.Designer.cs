@@ -82,6 +82,7 @@
             buttonExit3 = new Button();
             cartesianChart1 = new LiveChartsCore.SkiaSharpView.WinForms.CartesianChart();
             timerNotifyCheck = new System.Windows.Forms.Timer(components);
+            graphTimer = new System.Windows.Forms.Timer(components);
             tabControl.SuspendLayout();
             tabPageExpenses.SuspendLayout();
             PanelCenter.SuspendLayout();
@@ -760,6 +761,11 @@
             timerNotifyCheck.Interval = 1000;
             timerNotifyCheck.Tick += timerNotifyCheck_Tick;
             // 
+            // graphTimer
+            // 
+            graphTimer.Enabled = true;
+            graphTimer.Tick += graphTimer_Tick;
+            // 
             // ExpensesForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -857,5 +863,6 @@
         private System.Windows.Forms.Timer timerNotifyCheck;
         public FlowLayoutPanel flowLayoutPanelNotifications;
         public PictureBox pictureBoxBell;
+        private System.Windows.Forms.Timer graphTimer;
     }
 }

@@ -1,8 +1,3 @@
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.exe
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.deps.json
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.runtimeconfig.json
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.dll
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.pdb
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\HarfBuzzSharp.dll
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\LiveCharts.dll
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\LiveCharts.WinForms.dll
@@ -247,7 +242,6 @@ C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Shar
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\hostfxr.dll
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\hostpolicy.dll
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\mscordaccore.dll
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\mscordaccore_amd64_amd64_8.0.1725.26602.dll
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\mscordbi.dll
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\mscorrc.dll
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\msquic.dll
@@ -490,8 +484,14 @@ C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Shar
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.csproj.CoreCompileInputs.cache
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.sourcelink.json
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\Personal.EB6F0710.Up2Date
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.dll
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\refint\PersonalExpenseAndTaskManager.dll
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.pdb
 C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\PersonalExpenseAndTaskManager.genruntimeconfig.cache
-C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\ref\PersonalExpenseAndTaskManager.dll
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\TaskSpense Sharp.exe
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\TaskSpense Sharp.deps.json
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\TaskSpense Sharp.runtimeconfig.json
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\TaskSpense Sharp.dll
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\TaskSpense Sharp.pdb
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\TaskSpense Sharp.dll
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\refint\TaskSpense Sharp.dll
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\TaskSpense Sharp.pdb
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\obj\Release\net8.0-windows\win-x64\ref\TaskSpense Sharp.dll
+C:\Users\Proprietario\source\repos\PersonalExpenseAndTaskManager\TaskSpense-Sharp\PersonalExpenseAndTaskManager\bin\Release\net8.0-windows\win-x64\mscordaccore_amd64_amd64_8.0.2225.52707.dll

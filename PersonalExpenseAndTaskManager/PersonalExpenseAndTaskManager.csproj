@@ -8,6 +8,14 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationIcon>ico\logo_ts_sharp.ico</ApplicationIcon>
     <AssemblyName>TaskSpense Sharp</AssemblyName>
+	  
+	<SelfContained>true</SelfContained>
+	<PublishSingleFile>true</PublishSingleFile>
+
+	<Version>1.1.0</Version>
+	<FileVersion>1.1.0</FileVersion>
+
+
   </PropertyGroup>
 
   <ItemGroup>

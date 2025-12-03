@@ -21,7 +21,7 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_F2D4E57D0BCB44AFAA04C1FD0AA3F467"
+        "MsmKey" = "8:_DC5DF25D5400431D8FA4C8068C21D759"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -43,6 +43,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
         "Release"
         {
@@ -59,6 +67,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
     }
     "Deployable"
@@ -76,6 +92,16 @@
         {
             "LaunchCondition"
             {
+                "{A06ECF26-33A3-4562-8140-9B0E340D4F24}:_0137B72F45AE42069FA03BB6D42E755C"
+                {
+                "Name" = "8:.NET Core"
+                "Message" = "8:[VSDNETCOREMSG]"
+                "AllowLaterVersions" = "11:FALSE"
+                "InstallUrl" = "8:https://dotnet.microsoft.com/download/dotnet-core/[NetCoreVerMajorDotMinor]"
+                "IsNETCore" = "11:TRUE"
+                "Architecture" = "2:0"
+                "Runtime" = "2:0"
+                }
             }
         }
         "File"
@@ -85,7 +111,7 @@
             "SourcePath" = "8:..\\PersonalExpenseAndTaskManager\\ico\\logo_ts_sharp.ico"
             "TargetName" = "8:logo_ts_sharp.ico"
             "Tag" = "8:"
-            "Folder" = "8:_08DAF28ECFC749A98B450ADFC51E49F4"
+            "Folder" = "8:_78E817D81AB1421F9C26972306607B99"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -106,18 +132,6 @@
         }
         "Folder"
         {
-            "{994432C3-9487-495D-8656-3E829A8DBDDE}:_08DAF28ECFC749A98B450ADFC51E49F4"
-            {
-            "DefaultLocation" = "8:[TARGETDIR]"
-            "Name" = "8:ico #%d1"
-            "AlwaysCreate" = "11:FALSE"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Property" = "8:NEWPROPERTY1"
-                "Folders"
-                {
-                }
-            }
             "{1525181F-901A-416C-8A58-119130FE478E}:_58E769DE1E2C4CDAB11C04661DFAD2F7"
             {
             "Name" = "8:#1919"
@@ -173,7 +187,7 @@
         "UpgradeCode" = "8:{C386903D-70AA-4EE1-A077-B8CF303B3031}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
-        "RemovePreviousVersions" = "11:FALSE"
+        "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
         "ProductVersion" = "8:1.0.0"
@@ -184,7 +198,7 @@
         "Subject" = "8:"
         "ARPCONTACT" = "8:bo bo"
         "Keywords" = "8:"
-        "ARPCOMMENTS" = "8:A software to manage tasks, expenes and incomes"
+        "ARPCOMMENTS" = "8:A software to manage tasks, expenses and incomes"
         "ARPURLINFOABOUT" = "8:"
         "ARPPRODUCTICON" = "8:_678EBECA2DED473C844FF62BE9B1F12E"
         "ARPIconIndex" = "3:0"
@@ -289,46 +303,32 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_3F1A92914FE44927B03AECDCC36B7CD1"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_58F23E56D2AB468399B3D9ACCE08B46D"
             {
-            "Name" = "8:Shortcut to %sApplication Folder"
+            "Name" = "8:MyApp"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_78E817D81AB1421F9C26972306607B99"
-            "Folder" = "8:_78E817D81AB1421F9C26972306607B99"
-            "WorkingFolder" = "8:_78E817D81AB1421F9C26972306607B99"
-            "Icon" = "8:"
-            "Feature" = "8:"
-            }
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_9EA7AE76B49149ACB4A7B49DD1D816B0"
-            {
-            "Name" = "8:Shortcut to %sUser's Desktop"
-            "Arguments" = "8:"
-            "Description" = "8:"
-            "ShowCmd" = "3:1"
-            "IconIndex" = "3:0"
-            "Transitive" = "11:FALSE"
-            "Target" = "8:_C12F273480B14A659DE4807D39DD6398"
-            "Folder" = "8:_C12F273480B14A659DE4807D39DD6398"
-            "WorkingFolder" = "8:_C12F273480B14A659DE4807D39DD6398"
-            "Icon" = "8:"
-            "Feature" = "8:"
-            }
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_E8F26D00CE0B4BF093D9E94A1158CC44"
-            {
-            "Name" = "8:Shortcut to %sUser's Programs Menu"
-            "Arguments" = "8:"
-            "Description" = "8:"
-            "ShowCmd" = "3:1"
-            "IconIndex" = "3:0"
-            "Transitive" = "11:FALSE"
-            "Target" = "8:_58E769DE1E2C4CDAB11C04661DFAD2F7"
+            "Target" = "8:_DC5DF25D5400431D8FA4C8068C21D759"
             "Folder" = "8:_58E769DE1E2C4CDAB11C04661DFAD2F7"
-            "WorkingFolder" = "8:_58E769DE1E2C4CDAB11C04661DFAD2F7"
-            "Icon" = "8:"
+            "WorkingFolder" = "8:_78E817D81AB1421F9C26972306607B99"
+            "Icon" = "8:_678EBECA2DED473C844FF62BE9B1F12E"
+            "Feature" = "8:"
+            }
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_627EB9C1103B4903BCC5188C124F5773"
+            {
+            "Name" = "8:MyApp"
+            "Arguments" = "8:"
+            "Description" = "8:"
+            "ShowCmd" = "3:1"
+            "IconIndex" = "3:0"
+            "Transitive" = "11:FALSE"
+            "Target" = "8:_DC5DF25D5400431D8FA4C8068C21D759"
+            "Folder" = "8:_C12F273480B14A659DE4807D39DD6398"
+            "WorkingFolder" = "8:_78E817D81AB1421F9C26972306607B99"
+            "Icon" = "8:_678EBECA2DED473C844FF62BE9B1F12E"
             "Feature" = "8:"
             }
         }
@@ -730,9 +730,9 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_F2D4E57D0BCB44AFAA04C1FD0AA3F467"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_DC5DF25D5400431D8FA4C8068C21D759"
             {
-            "SourcePath" = "8:..\\PersonalExpenseAndTaskManager\\obj\\Debug\\net8.0-windows\\PersonalExpenseAndTaskManager.dll"
+            "SourcePath" = "8:..\\PersonalExpenseAndTaskManager\\obj\\Release\\net8.0-windows\\TaskSpense Sharp.dll"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_78E817D81AB1421F9C26972306607B99"

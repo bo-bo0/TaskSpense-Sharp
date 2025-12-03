@@ -1,0 +1,9 @@
+C:\Users\Proprietario\Desktop\TSS\TaskSpense Sharp.pdb
+C:\Users\Proprietario\Desktop\TSS\D3DCompiler_47_cor3.dll
+C:\Users\Proprietario\Desktop\TSS\PenImc_cor3.dll
+C:\Users\Proprietario\Desktop\TSS\PresentationNative_cor3.dll
+C:\Users\Proprietario\Desktop\TSS\vcruntime140_cor3.dll
+C:\Users\Proprietario\Desktop\TSS\wpfgfx_cor3.dll
+C:\Users\Proprietario\Desktop\TSS\libHarfBuzzSharp.dll
+C:\Users\Proprietario\Desktop\TSS\libSkiaSharp.dll
+C:\Users\Proprietario\Desktop\TSS\TaskSpense Sharp.exe

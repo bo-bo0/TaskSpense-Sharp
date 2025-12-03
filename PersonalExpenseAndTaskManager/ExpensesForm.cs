@@ -318,7 +318,6 @@ namespace PersonalExpenseAndTaskManager
 
             else if (tasks.Count == 1)
             {
-
                 if (!TextActions.spacesString(tasks[0].Deadline ?? " ")) { dataGridViewTasks.DataSource = tasks; labelNoSortResult.Visible = false; }
             }
         }
@@ -383,7 +382,7 @@ namespace PersonalExpenseAndTaskManager
                 Global.FullDescriptionFlag = true;
 
                 dataGridViewTasks.ClearSelection();
-                dataGridViewTasks.Rows[e.RowIndex].Selected = true; 
+                dataGridViewTasks.Rows[e.RowIndex].Selected = true;
 
                 //description area
                 string? current_description = $"{dataGridViewTasks.Rows[e.RowIndex].Cells[e.ColumnIndex].Value}";
@@ -447,11 +446,10 @@ namespace PersonalExpenseAndTaskManager
                 };
 
                 cartesianChart1.Series = new ISeries[] { lineSeries };
-
-                cartesianChart1.Update();
-
-                Global.AlreadyCartesian = true;
             }
+
+            cartesianChart1.Update();
+
             buttonExOrTas.Text = Global.CurrentPage;
 
             tabControl.SelectedIndex = 2;
@@ -499,10 +497,10 @@ namespace PersonalExpenseAndTaskManager
         {
             using (var player = new SoundPlayer(Properties.Resources.click)) { player.Play(); }
 
-                Global.NotificationPanelIsOpen = !flowLayoutPanelNotifications.Visible;
+            Global.NotificationPanelIsOpen = !flowLayoutPanelNotifications.Visible;
 
             if (flowLayoutPanelNotifications.Visible)
-            { 
+            {
                 flowLayoutPanelNotifications.Visible = false;
 
                 //mark notifications as read
@@ -516,7 +514,7 @@ namespace PersonalExpenseAndTaskManager
 
                 readNotificationsTh.Start();
                 /////////////////////////////////
-                
+
                 TimerClass.NotificationUpdateTick(true);
 
                 //reset bell image
@@ -530,6 +528,31 @@ namespace PersonalExpenseAndTaskManager
         private void timerNotifyCheck_Tick(object sender, EventArgs e)
         {
             TimerClass.NotificationUpdateTick();
+        }
+
+        private void graphTimer_Tick(object sender, EventArgs e)
+        {
+            if (Global.AlreadyCartesian) 
+            { return; }
+
+            var expensesValues = new List<double>();
+
+            foreach (var item in expenses)
+                expensesValues.Add(Convert.ToDouble(item.Amount));
+
+            expensesValues.Reverse();
+
+            var lineSeries = new LineSeries<double>
+            {
+                Values = expensesValues,
+                Fill = null
+            };
+
+            cartesianChart1.Series = new ISeries[] { lineSeries };
+
+            cartesianChart1.Update();
+
+            Global.AlreadyCartesian = true;
         }
     }
 
@@ -662,7 +685,7 @@ namespace PersonalExpenseAndTaskManager
         public static string CurrentPage = "Expenses"; //Graphics page excluded
         public static bool LightTheme = true;
         public static string? themeFile = null;
-        public static bool NotificationPanelIsOpen = false; 
+        public static bool NotificationPanelIsOpen = false;
 
         //global methods
         public static T? FindControlRecursive<T>(Control parent) where T : Control
