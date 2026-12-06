@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "Q7Dz3LKPm5Y=",
+  "dgSpecHash": "JHWz/ZZY/JY=",
   "success": true,
   "projectFilePath": "C:\\Users\\Proprietario\\source\\repos\\PersonalExpenseAndTaskManager\\TaskSpense-Sharp\\PersonalExpenseAndTaskManager\\PersonalExpenseAndTaskManager.csproj",
   "expectedPackageFiles": [
@@ -13,7 +13,7 @@
     "C:\\Users\\Proprietario\\.nuget\\packages\\livechartscore\\2.0.0-rc5.4\\livechartscore.2.0.0-rc5.4.nupkg.sha512",
     "C:\\Users\\Proprietario\\.nuget\\packages\\livechartscore.skiasharpview\\2.0.0-rc5.4\\livechartscore.skiasharpview.2.0.0-rc5.4.nupkg.sha512",
     "C:\\Users\\Proprietario\\.nuget\\packages\\livechartscore.skiasharpview.winforms\\2.0.0-rc5.4\\livechartscore.skiasharpview.winforms.2.0.0-rc5.4.nupkg.sha512",
-    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.22\\microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
+    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.33\\microsoft.net.illink.tasks.8.0.33.nupkg.sha512",
     "C:\\Users\\Proprietario\\.nuget\\packages\\opentk\\3.1.0\\opentk.3.1.0.nupkg.sha512",
     "C:\\Users\\Proprietario\\.nuget\\packages\\opentk.glcontrol\\3.1.0\\opentk.glcontrol.3.1.0.nupkg.sha512",
     "C:\\Users\\Proprietario\\.nuget\\packages\\skiasharp\\3.116.1\\skiasharp.3.116.1.nupkg.sha512",
@@ -22,9 +22,9 @@
     "C:\\Users\\Proprietario\\.nuget\\packages\\skiasharp.nativeassets.win32\\3.116.1\\skiasharp.nativeassets.win32.3.116.1.nupkg.sha512",
     "C:\\Users\\Proprietario\\.nuget\\packages\\skiasharp.views.desktop.common\\3.116.1\\skiasharp.views.desktop.common.3.116.1.nupkg.sha512",
     "C:\\Users\\Proprietario\\.nuget\\packages\\skiasharp.views.windowsforms\\3.116.1\\skiasharp.views.windowsforms.3.116.1.nupkg.sha512",
-    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.22\\microsoft.aspnetcore.app.runtime.win-x64.8.0.22.nupkg.sha512",
-    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.22\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.22.nupkg.sha512",
-    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.22\\microsoft.netcore.app.runtime.win-x64.8.0.22.nupkg.sha512"
+    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.33\\microsoft.aspnetcore.app.runtime.win-x64.8.0.33.nupkg.sha512",
+    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.33\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.33.nupkg.sha512",
+    "C:\\Users\\Proprietario\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.33\\microsoft.netcore.app.runtime.win-x64.8.0.33.nupkg.sha512"
   ],
   "logs": [
     {
@@ -36,7 +36,7 @@
       "filePath": "C:\\Users\\Proprietario\\source\\repos\\PersonalExpenseAndTaskManager\\TaskSpense-Sharp\\PersonalExpenseAndTaskManager\\PersonalExpenseAndTaskManager.csproj",
       "libraryId": "LiveCharts",
       "targetGraphs": [
-        "net8.0-windows7.0"
+        "net8.0-windows"
       ]
     },
     {
@@ -48,7 +48,7 @@
       "filePath": "C:\\Users\\Proprietario\\source\\repos\\PersonalExpenseAndTaskManager\\TaskSpense-Sharp\\PersonalExpenseAndTaskManager\\PersonalExpenseAndTaskManager.csproj",
       "libraryId": "LiveCharts.WinForms",
       "targetGraphs": [
-        "net8.0-windows7.0"
+        "net8.0-windows"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "filePath": "C:\\Users\\Proprietario\\source\\repos\\PersonalExpenseAndTaskManager\\TaskSpense-Sharp\\PersonalExpenseAndTaskManager\\PersonalExpenseAndTaskManager.csproj",
       "libraryId": "LiveCharts.Wpf",
       "targetGraphs": [
-        "net8.0-windows7.0"
+        "net8.0-windows"
       ]
     },
     {
@@ -72,7 +72,7 @@
       "filePath": "C:\\Users\\Proprietario\\source\\repos\\PersonalExpenseAndTaskManager\\TaskSpense-Sharp\\PersonalExpenseAndTaskManager\\PersonalExpenseAndTaskManager.csproj",
       "libraryId": "OpenTK",
       "targetGraphs": [
-        "net8.0-windows7.0"
+        "net8.0-windows"
       ]
     },
     {
@@ -84,7 +84,7 @@
       "filePath": "C:\\Users\\Proprietario\\source\\repos\\PersonalExpenseAndTaskManager\\TaskSpense-Sharp\\PersonalExpenseAndTaskManager\\PersonalExpenseAndTaskManager.csproj",
       "libraryId": "OpenTK.GLControl",
       "targetGraphs": [
-        "net8.0-windows7.0"
+        "net8.0-windows"
       ]
     },
     {
@@ -96,7 +96,7 @@
       "filePath": "C:\\Users\\Proprietario\\source\\repos\\PersonalExpenseAndTaskManager\\TaskSpense-Sharp\\PersonalExpenseAndTaskManager\\PersonalExpenseAndTaskManager.csproj",
       "libraryId": "SkiaSharp.Views.WindowsForms",
       "targetGraphs": [
-        "net8.0-windows7.0"
+        "net8.0-windows"
       ]
     }
   ]

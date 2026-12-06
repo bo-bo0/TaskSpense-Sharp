@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskSpense Sharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.1.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.1.0+cd16e60a27d25a96c6f59a1f973add87cd42e88f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.1.0+cb59847efe74d6852308ffa8504ba74113c437ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskSpense Sharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskSpense Sharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.1.0.0")]
